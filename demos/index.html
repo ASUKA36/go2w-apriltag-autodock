@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>go2w AprilTag auto-dock demos</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 960px; margin: 2rem auto; padding: 0 1rem; background: #0d1117; color: #e6edf3; }
+    a { color: #58a6ff; }
+    video { width: 100%; max-width: 420px; display: block; background: #000; border-radius: 8px; }
+    section { margin: 2rem 0; }
+    p { color: #8b949e; }
+  </style>
+</head>
+<body>
+  <h1>go2w AprilTag auto-dock</h1>
+  <p><a href="https://github.com/ASUKA36/go2w-apriltag-autodock">https://github.com/ASUKA36/go2w-apriltag-autodock</a></p>
+  <section id="charging">
+    <h2>Charging confirmation</h2>
+    <p>Tested in an open area. The robot returns to the charging bay and checks whether charging starts. If the charging pad is powered, the robot confirms that it is charging. If the pad is not connected to power, induction charging fails: the robot backs out of the bay and lines up again.</p>
+    <video src="charging_confirmation.mp4" controls playsinline preload="metadata"></video>
+  </section>
+  <section id="enter-bay">
+    <h2>Entering the bay</h2>
+    <p>The robot enters the bay and crouches, using AprilTag and lidar the whole way. The custom kennel has not arrived, so boxes stand in for the two side walls. Pre-alignment is finished outside the bay, which makes the entry more accurate and lowers the chance of hitting the sides.</p>
+    <video src="enter_bay.mp4" controls playsinline preload="metadata"></video>
+  </section>
+</body>
+</html>

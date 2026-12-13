@@ -10,6 +10,15 @@ This repo includes:
 
 > GitHub: https://github.com/ASUKA36/go2w-apriltag-autodock
 
+## Demos
+
+Play the clips in the browser: [demo page](https://asuka36.github.io/go2w-apriltag-autodock/demos/).
+
+| Clip | What it shows |
+|------|----------------|
+| [Charging confirmation](https://asuka36.github.io/go2w-apriltag-autodock/demos/#charging) | Return to the bay and confirm charging. If the pad has no power, the robot backs out and realigns. |
+| [Entering the bay](https://asuka36.github.io/go2w-apriltag-autodock/demos/#enter-bay) | AprilTag and lidar entry and crouch. Boxes stand in for the side walls, with pre-alignment outside the bay. |
+
 ## Features
 
 - **No global map or odometry dependency.** The controller mainly subscribes to `/tag_detections` (and optionally `/scan`), which fits a fixed charging bay.
